@@ -56,7 +56,7 @@ input::placeholder,textarea::placeholder{color:#767676}
 <div class="oc-track" style="{{trackStyle}}">
 <sc-for list="{{slides}}" as="s" hint-placeholder-count="5">
 <div aria-roledescription="slide" aria-label="{{s.label}}" aria-hidden="{{s.hidden}}" style="flex: 0 0 100%; aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center;">
-<img src="{{s.src}}" alt="{{s.alt}}" style="display: block; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply;">
+<img src="{{s.src}}" alt="{{s.alt}}" style="display: block; width: calc(100% - 4px); height: calc(100% - 4px); object-fit: cover; mix-blend-mode: multiply;">
 </div>
 </sc-for>
 </div>
