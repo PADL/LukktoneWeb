@@ -21,8 +21,8 @@ input::placeholder,textarea::placeholder{color:#767676}
 .oc-form{grid-template-columns:minmax(0,1fr) !important}
 .oc-spec{grid-template-columns:minmax(0,1fr) !important;gap:2px !important}
 .oc-topnav{display:none !important}
-.oc-hero{width:92% !important}
 }
+@media (prefers-reduced-motion:reduce){.oc-track{transition:none !important}}
 </style>
 </helmet>
 <div style="font-family: 'Switzer', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.6; color: #111; background: #fff; width: 100%;">
@@ -46,11 +46,26 @@ input::placeholder,textarea::placeholder{color:#767676}
 
 <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; padding: 72px 0 40px; flex-wrap: wrap;">
 <h1 style="margin: 0; font-weight: 400; font-size: clamp(3rem, 7vw, 6.5rem); line-height: .95; letter-spacing: -.035em;">Monitor Two</h1>
+<div style="display: flex; gap: 28px;">
+<button type="button" onClick="{{prev}}" aria-label="Previous image" style="background: none; border: 0; cursor: pointer; font: inherit; color: #444; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; padding: 12px 0;">Prev</button>
+<button type="button" onClick="{{next}}" aria-label="Next image" style="background: none; border: 0; cursor: pointer; font: inherit; color: #444; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; padding: 12px 0;">Next</button>
+</div>
 </div>
 
-<div style="background: #f3f3f1; aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center;">
-<img class="oc-hero" src="/_blob/f346adc8e45f3c7b6cceb10c5122ef71" alt="Monitor Two personal monitor mixer with touchscreen and three rotary encoders" style="display: block; width: 78%; height: auto; object-fit: contain;">
+<div aria-roledescription="carousel" aria-label="Monitor Two renders" style="background: #f3f3f1; overflow: hidden;">
+<div class="oc-track" style="{{trackStyle}}">
+<sc-for list="{{slides}}" as="s" hint-placeholder-count="5">
+<div aria-roledescription="slide" aria-label="{{s.label}}" aria-hidden="{{s.hidden}}" style="flex: 0 0 100%; aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center;">
+<img src="{{s.src}}" alt="{{s.alt}}" style="display: block; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply;">
 </div>
+</sc-for>
+</div>
+</div>
+<ul style="display: flex; flex-wrap: wrap; gap: 20px; padding: 18px 0 0; margin: 0; list-style: none;">
+<sc-for list="{{dots}}" as="d" hint-placeholder-count="5">
+<li><button type="button" onClick="{{d.pick}}" aria-current="{{d.current}}" aria-label="{{d.aria}}" style="{{d.style}}">{{d.num}}</button></li>
+</sc-for>
+</ul>
 
 <section id="about" class="oc-row" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 48px; padding: 96px 0;">
 <div><h2 style="margin: 0; font-weight: 500; font-size: 1.5rem; letter-spacing: -.015em; line-height: 1.2;">About</h2></div>
@@ -153,9 +168,32 @@ input::placeholder,textarea::placeholder{color:#767676}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3200}}'>
 class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { i: 0 };
+  }
   renderVals() {
+    var shots = [
+      { src: '/_blob/877807bec788c2c4e4fbb036f49ade1a', alt: 'Monitor Two from the front, showing the touchscreen mixer and three rotary encoders' },
+      { src: '/_blob/83c92f37dc42eb03b8fdbc9883f0491f', alt: 'Monitor Two from below: mounting bracket, XLR line outputs, etherCON network ports and 12 V input' },
+      { src: '/_blob/a1335a2dae679151e9f65b6ba00bbdd6', alt: 'Close-up of the Monitor Two touchscreen and encoders, with cables connected' },
+      { src: '/_blob/d31936c8e5bb7187a6a39bf9eeb62f92', alt: 'Monitor Two front edge with two headphone outputs' },
+      { src: '/_blob/72139763dbc6ab13afe92a6d37b2f541', alt: 'Monitor Two rear panel: left and right XLR line outputs, two etherCON network ports and 12 V DC input' }
+    ];
+    var n = shots.length, i = this.state.i, self = this;
+    var go = function (k) { self.setState({ i: (k + n) % n }); };
+    var base = 'background: none; border: 0; cursor: pointer; font: inherit; font-size: .78rem; font-variant-numeric: tabular-nums; padding: 10px 0 4px; border-bottom: 1px solid ';
     return {
       yes: true,
+      trackStyle: 'display: flex; transition: transform .7s cubic-bezier(.6,0,.2,1); transform: translateX(-' + (i * 100) + '%);',
+      slides: shots.map(function (s, k) { return { src: s.src, alt: s.alt, label: (k + 1) + ' of ' + n, hidden: k !== i }; }),
+      dots: shots.map(function (s, k) {
+        var on = k === i;
+        return { num: '0' + (k + 1), aria: 'Show image ' + (k + 1), current: on, pick: function () { go(k); },
+          style: base + (on ? '#111; color: #111;' : 'transparent; color: #444;') };
+      }),
+      prev: function () { go(i - 1); },
+      next: function () { go(i + 1); },
       send: function (e) {
         e.preventDefault();
         var f = new FormData(e.target);
