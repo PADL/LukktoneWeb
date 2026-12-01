@@ -9,7 +9,7 @@
 <x-dc>
 <helmet>
 <style>
-body{margin:0;background:#fff;-webkit-font-smoothing:antialiased}
+body{margin:0;background:#EFECE4;-webkit-font-smoothing:antialiased}
 a{color:#111;text-decoration:none}a:hover{color:#8a8a8a}
 details>summary{list-style:none}
 details>summary::-webkit-details-marker{display:none}
@@ -25,7 +25,7 @@ input::placeholder,textarea::placeholder{color:#767676}
 @media (prefers-reduced-motion:reduce){.oc-track{transition:none !important}}
 </style>
 </helmet>
-<div style="font-family: 'Switzer', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.6; color: #111; background: #fff; width: 100%;">
+<div style="font-family: 'Switzer', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.6; color: #111; background: #EFECE4; width: 100%;">
 
 <header style="display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 28px clamp(24px, 5vw, 72px); max-width: 1440px; margin: 0 auto; box-sizing: border-box;">
 <a href="MonitorTwo.dc.html" style="font-weight: 600; font-size: 1.05rem; letter-spacing: .2em;">LUKKTONE</a>
@@ -38,7 +38,7 @@ input::placeholder,textarea::placeholder{color:#767676}
 
 <main style="max-width: 1440px; margin: 0 auto; padding: 0 clamp(24px, 5vw, 72px); box-sizing: border-box;">
 
-<nav aria-label="Products" style="display: flex; gap: 32px; padding-top: 24px; border-bottom: 1px solid #e2e2e2; overflow-x: auto; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">
+<nav aria-label="Products" style="display: flex; gap: 32px; padding-top: 24px; border-bottom: 1px solid #D6D2C7; overflow-x: auto; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">
 <a href="MonitorTwo.dc.html" aria-current="page" style="color: #111; padding-bottom: 12px; margin-bottom: -1px; border-bottom: 1px solid #111; white-space: nowrap;">Monitor Two</a>
 <a href="RouterOne.dc.html" style="color: #444; padding-bottom: 12px; margin-bottom: -1px; border-bottom: 1px solid transparent; white-space: nowrap;">Router One</a>
 <a href="Main.dc.html" style="color: #444; padding-bottom: 12px; margin-bottom: -1px; border-bottom: 1px solid transparent; white-space: nowrap;">OCACON</a>
@@ -52,10 +52,10 @@ input::placeholder,textarea::placeholder{color:#767676}
 </div>
 </div>
 
-<div aria-roledescription="carousel" aria-label="Monitor Two renders" style="background: #f3f3f1; overflow: hidden;">
+<div aria-roledescription="carousel" aria-label="Monitor Two renders" style="background: #E5E2D8; overflow: hidden;">
 <div class="oc-track" style="{{trackStyle}}">
 <sc-for list="{{slides}}" as="s" hint-placeholder-count="5">
-<div aria-roledescription="slide" aria-label="{{s.label}}" aria-hidden="{{s.hidden}}" style="flex: 0 0 100%; aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center;">
+<div aria-roledescription="slide" aria-label="{{s.label}}" aria-hidden="{{s.hidden}}" style="flex: 0 0 100%; aspect-ratio: 16 / 9; background: #E5E2D8; display: flex; align-items: center; justify-content: center;">
 <img src="{{s.src}}" alt="{{s.alt}}" style="display: block; width: calc(100% - 4px); height: calc(100% - 4px); object-fit: cover; mix-blend-mode: multiply;">
 </div>
 </sc-for>
@@ -71,7 +71,7 @@ input::placeholder,textarea::placeholder{color:#767676}
 <div><h2 style="margin: 0; font-weight: 500; font-size: 1.5rem; letter-spacing: -.015em; line-height: 1.2;">About</h2></div>
 <div>
 <p style="margin: 0; font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.4; letter-spacing: -.01em; max-width: 34ch; text-wrap: pretty;">A low latency personal monitor mixer with Dante, AES67 and Milan support, two independent outputs, and a high resolution OLED touchscreen.</p>
-<dl style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 28px; margin: 56px 0 0; padding-top: 28px; border-top: 1px solid #e2e2e2;">
+<dl style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 28px; margin: 56px 0 0; padding-top: 28px; border-top: 1px solid #D6D2C7;">
 <div><dt style="color: #595959; margin-bottom: 6px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Channels</dt><dd style="margin: 0; font-size: 1.05rem; font-weight: 500;">64 (32)</dd></div>
 <div><dt style="color: #595959; margin-bottom: 6px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Latency</dt><dd style="margin: 0; font-size: 1.05rem; font-weight: 500;">&lt; 1 ms</dd></div>
 <div><dt style="color: #595959; margin-bottom: 6px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Networking</dt><dd style="margin: 0; font-size: 1.05rem; font-weight: 500;">Dante, AES67, Milan</dd></div>
@@ -81,10 +81,10 @@ input::placeholder,textarea::placeholder{color:#767676}
 </div>
 </section>
 
-<section id="specs" class="oc-row" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 48px; padding: 96px 0; border-top: 1px solid #e2e2e2;">
+<section id="specs" class="oc-row" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 48px; padding: 96px 0; border-top: 1px solid #D6D2C7;">
 <div><h2 style="margin: 0; font-weight: 500; font-size: 1.5rem; letter-spacing: -.015em; line-height: 1.2;">Specifications</h2></div>
 <div>
-<details open="{{yes}}" style="border-top: 1px solid #e2e2e2; border-bottom: 1px solid #e2e2e2;">
+<details open="{{yes}}" style="border-top: 1px solid #D6D2C7; border-bottom: 1px solid #D6D2C7;">
 <summary style="cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 0; font-size: 1.15rem; letter-spacing: -.01em;">Network</summary>
 <dl style="display: flex; flex-direction: column; margin: 0; padding: 0 0 28px;">
 <div class="oc-spec" style="display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 24px; padding: 10px 0;"><dt style="color: #595959; padding-top: 4px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">I/O count</dt><dd style="margin: 0;">64 channels of Dante/AES67<div style="color: #444;">32 channels of Milan<sup style="font-size: .8em; line-height: 0;">‡</sup></div></dd></div>
@@ -93,7 +93,7 @@ input::placeholder,textarea::placeholder{color:#767676}
 <div class="oc-spec" style="display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 24px; padding: 10px 0;"><dt style="color: #595959; padding-top: 4px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Remote control</dt><dd style="margin: 0;">OCA (AES70), OSC and NMOS (IS-04, IS-05 and IS-12) control of all parameters<div style="color: #444;">Remote control and orchestration apps</div><div style="color: #444;">Input label synchronisation with Pro Tools</div></dd></div>
 </dl>
 </details>
-<details style="border-bottom: 1px solid #e2e2e2;">
+<details style="border-bottom: 1px solid #D6D2C7;">
 <summary style="cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 0; font-size: 1.15rem; letter-spacing: -.01em;">Audio</summary>
 <dl style="display: flex; flex-direction: column; margin: 0; padding: 0 0 28px;">
 <div class="oc-spec" style="display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 24px; padding: 10px 0;"><dt style="color: #595959; padding-top: 4px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Converters</dt><dd style="margin: 0;">AKM AK4499EX/AK4191 64-bit DACs with external jitter cleaner</dd></div>
@@ -102,14 +102,14 @@ input::placeholder,textarea::placeholder{color:#767676}
 <div class="oc-spec" style="display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 24px; padding: 10px 0;"><dt style="color: #595959; padding-top: 4px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Outputs</dt><dd style="margin: 0;">Two independent headphone outputs<div style="color: #444;">XLR line output mirroring second headphone</div><div style="color: #444;">Both mixes also available as Dante network outputs</div></dd></div>
 </dl>
 </details>
-<details style="border-bottom: 1px solid #e2e2e2;">
+<details style="border-bottom: 1px solid #D6D2C7;">
 <summary style="cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 0; font-size: 1.15rem; letter-spacing: -.01em;">User Interface</summary>
 <dl style="display: flex; flex-direction: column; margin: 0; padding: 0 0 28px;">
 <div class="oc-spec" style="display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 24px; padding: 10px 0;"><dt style="color: #595959; padding-top: 4px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Display</dt><dd style="margin: 0;">7″ OLED high resolution touchscreen with Gorilla Glass<div style="color: #444;">Three assignable rotary encoders</div></dd></div>
 <div class="oc-spec" style="display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 24px; padding: 10px 0;"><dt style="color: #595959; padding-top: 4px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Groups</dt><dd style="margin: 0;">8 channel groups (VCAs), freely assignable across channels</dd></div>
 </dl>
 </details>
-<details style="border-bottom: 1px solid #e2e2e2;">
+<details style="border-bottom: 1px solid #D6D2C7;">
 <summary style="cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 0; font-size: 1.15rem; letter-spacing: -.01em;">Physical</summary>
 <dl style="display: flex; flex-direction: column; margin: 0; padding: 0 0 28px;">
 <div class="oc-spec" style="display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 24px; padding: 10px 0;"><dt style="color: #595959; padding-top: 4px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Dimensions</dt><dd style="margin: 0;">223 × 138 × 35 mm</dd></div>
@@ -125,17 +125,17 @@ input::placeholder,textarea::placeholder{color:#767676}
 </div>
 </section>
 
-<section id="contact" class="oc-row" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 48px; padding: 96px 0; border-top: 1px solid #e2e2e2;">
+<section id="contact" class="oc-row" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 48px; padding: 96px 0; border-top: 1px solid #D6D2C7;">
 <div style="display: flex; flex-direction: column; gap: 14px; align-items: flex-start;">
 <h2 style="margin: 0; font-weight: 500; font-size: 1.5rem; letter-spacing: -.015em; line-height: 1.2;">Contact</h2>
 <a href="mailto:hello@lukktone.com" style="color: #595959;">hello@lukktone.com</a>
 </div>
 <form class="oc-form" onSubmit="{{send}}" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 48px;">
-<div style="display: flex; flex-direction: column; gap: 8px; padding: 18px 0; border-bottom: 1px solid #e2e2e2;"><label for="m-name" style="color: #595959; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Name</label><input id="m-name" name="name" required="{{yes}}" placeholder="Your name" style="background: none; border: 0; font: inherit; color: #111; width: 100%; outline: none;"></div>
-<div style="display: flex; flex-direction: column; gap: 8px; padding: 18px 0; border-bottom: 1px solid #e2e2e2;"><label for="m-email" style="color: #595959; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Email</label><input id="m-email" type="email" name="email" required="{{yes}}" placeholder="you@studio.com" style="background: none; border: 0; font: inherit; color: #111; width: 100%; outline: none;"></div>
-<div style="display: flex; flex-direction: column; gap: 8px; padding: 18px 0; border-bottom: 1px solid #e2e2e2;"><label for="m-org" style="color: #595959; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Organisation</label><input id="m-org" name="organisation" placeholder="Optional" style="background: none; border: 0; font: inherit; color: #111; width: 100%; outline: none;"></div>
-<div style="display: flex; flex-direction: column; gap: 8px; padding: 18px 0; border-bottom: 1px solid #e2e2e2;"><label for="m-app" style="color: #595959; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Application</label><select id="m-app" name="application" style="background: none; border: 0; font: inherit; color: #111; width: 100%; outline: none;"><option value="">Select…</option><option>Studio</option><option>Live</option><option>Broadcast</option><option>Install</option><option>Other</option></select></div>
-<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 8px; padding: 18px 0; border-bottom: 1px solid #e2e2e2;"><label for="m-msg" style="color: #595959; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Message</label><textarea id="m-msg" name="message" rows="2" placeholder="Channel counts, quantities, timing — anything useful" style="background: none; border: 0; font: inherit; color: #111; width: 100%; outline: none; resize: vertical; min-height: 3.2em;"></textarea></div>
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 18px 0; border-bottom: 1px solid #D6D2C7;"><label for="m-name" style="color: #595959; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Name</label><input id="m-name" name="name" required="{{yes}}" placeholder="Your name" style="background: none; border: 0; font: inherit; color: #111; width: 100%; outline: none;"></div>
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 18px 0; border-bottom: 1px solid #D6D2C7;"><label for="m-email" style="color: #595959; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Email</label><input id="m-email" type="email" name="email" required="{{yes}}" placeholder="you@studio.com" style="background: none; border: 0; font: inherit; color: #111; width: 100%; outline: none;"></div>
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 18px 0; border-bottom: 1px solid #D6D2C7;"><label for="m-org" style="color: #595959; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Organisation</label><input id="m-org" name="organisation" placeholder="Optional" style="background: none; border: 0; font: inherit; color: #111; width: 100%; outline: none;"></div>
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 18px 0; border-bottom: 1px solid #D6D2C7;"><label for="m-app" style="color: #595959; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Application</label><select id="m-app" name="application" style="background: none; border: 0; font: inherit; color: #111; width: 100%; outline: none;"><option value="">Select…</option><option>Studio</option><option>Live</option><option>Broadcast</option><option>Install</option><option>Other</option></select></div>
+<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 8px; padding: 18px 0; border-bottom: 1px solid #D6D2C7;"><label for="m-msg" style="color: #595959; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Message</label><textarea id="m-msg" name="message" rows="2" placeholder="Channel counts, quantities, timing — anything useful" style="background: none; border: 0; font: inherit; color: #111; width: 100%; outline: none; resize: vertical; min-height: 3.2em;"></textarea></div>
 <div style="grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding-top: 28px; flex-wrap: wrap;">
 <button type="submit" style="background: none; border: 0; border-bottom: 1px solid #111; padding: 12px 0 4px; cursor: pointer; font: inherit; color: #111; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;">Send enquiry</button>
 </div>
@@ -143,7 +143,7 @@ input::placeholder,textarea::placeholder{color:#767676}
 </section>
 </main>
 
-<footer style="border-top: 1px solid #e2e2e2; padding: 72px 0 56px;">
+<footer style="border-top: 1px solid #D6D2C7; padding: 72px 0 56px;">
 <div class="oc-row" style="max-width: 1440px; margin: 0 auto; padding: 0 clamp(24px, 5vw, 72px); box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 48px;">
 <div style="display: flex; flex-direction: column; gap: 2px; color: #444; font-size: .92rem;">
 <span style="color: #111; margin-bottom: 4px; font-weight: 600; font-size: 1.05rem; letter-spacing: .2em;">LUKKTONE</span>
